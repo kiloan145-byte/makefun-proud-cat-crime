@@ -7,12 +7,16 @@
 Entry for the make.fun bounty
 [Proud Cat, Obvious Crime Scene: Wordless Picture Contest](https://make.fun/bounty/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8).
 
-One wordless picture: a smug orange tabby sits chest-out with a serene,
-innocent, half-lidded face beside an overturned terracotta flowerpot.
-Soil spills across the floor, the uprooted plant flops out roots-first,
-a trail of soil paw prints leads straight to the cat, and one front paw
-is still planted in the dirt. No text anywhere — the deadpan gag reads
-at thumbnail size.
+One wordless picture (rebuild): a huge fluffy white cat sits upright
+like a proud statue, chin raised high, eyes serenely half-closed,
+tiny smug smile — utterly convinced it has done nothing wrong. One
+front paw is raised daintily and stained dark brown with coffee, and
+a big coffee splash marks its white chest like a medal. Beside it an
+oversized bright red mug lies tipped on its side, a glossy dark
+coffee pool spills across the floor, and coffee paw prints lead
+straight to the cat. Plain cream background, no text anywhere — the
+white cat, dark pool and red mug read as three bold shapes at
+thumbnail size.
 
 The artwork was generated with Muse Image 2 and is embedded in
 `main.py` as base64 (JPEG bytes, 1024x1024, under the 1 MiB gate),
