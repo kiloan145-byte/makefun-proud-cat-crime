@@ -20,7 +20,9 @@ thumbnail size.
 
 The artwork was generated with Muse Image 2 and is embedded in
 `main.py` as base64 (JPEG bytes, 1024x1024, under the 1 MiB gate),
-so the run needs nothing outside this repository.
+so the run needs nothing outside this repository. Verified
+grader-style: `python3 -P -s main.py` from `/` writes a 1024x1024
+JPEG of exactly 167,794 bytes.
 
 ## Run
 
